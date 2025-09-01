@@ -1,0 +1,22 @@
+# 🔹 Entorno virtual
+.venv/
+
+# 🔹 Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# 🔹 Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# 🔹 Archivos temporales de editores
+.vscode/
+.idea/
+
+# 🔹 Carpeta de rostros conocidos (ignorar contenido, mantener carpeta)
+data/known_faces/*
+!.gitignore
+
